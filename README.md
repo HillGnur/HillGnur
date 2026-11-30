@@ -15,7 +15,7 @@
 </div>
 
 **********
-
+<div align="center">
 <h3 align="center">Principais Linguagens e Ferramentas</h3>
 <img src="https://github.com/yurijserrano/Github-Profile-Readme-Logos/blob/master/programming%20languages/bash.svg" width="70px"/>
 <img src="https://raw.githubusercontent.com/yurijserrano/Github-Profile-Readme-Logos/refs/heads/master/programming%20languages/c.svg" width="70px"/>
@@ -26,3 +26,4 @@
 <img src="https://github.com/yurijserrano/Github-Profile-Readme-Logos/blob/master/programming%20languages/c%2B%2B.svg" width="70px"/>
 <img src="https://github.com/yurijserrano/Github-Profile-Readme-Logos/blob/master/databases/mysql.svg" width="70px"/>
 <img src="https://github.com/yurijserrano/Github-Profile-Readme-Logos/blob/master/databases/postgresql.svg" width="70px"/>
+</div>
