@@ -15,19 +15,6 @@
 </div>
 
 **********
-  
-<div align="center">
-  <a href="https://cursos.alura.com.br/user/murilo-gamboa-melo"> <img src="https://www.alura.com.br/assets/img/home/alura-logo.1730889067.svg" width="70px"/></a>
-</div>
-
-<br />
-
-<div align="center">
-  <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=HillGnur&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=HillGnur&layout=compact&langs_count=8&theme=radical"/>
-<div>
-
-***********
 
 <h3 align="center">Principais Linguagens e Ferramentas</h3>
 <img src="https://github.com/yurijserrano/Github-Profile-Readme-Logos/blob/master/programming%20languages/bash.svg" width="70px"/>
